@@ -15,27 +15,27 @@ collection: illustrations
 
 * Concept
 <br>
-![](/images/empty-heart/empty-heart-concept.PNG){:height="70%" width="70%"}
+![](/images/empty-heart/empty-heart-concept.png){:height="70%" width="70%"}
 
 * Rough
 <br>
-![](/images/empty-heart/empty-heart-rough.PNG){:height="70%" width="70%"}
+![](/images/empty-heart/empty-heart-rough.png){:height="70%" width="70%"}
 
 * Basecolor
 <br>
-![](/images/empty-heart/empty-heart-basecolor.PNG){:height="70%" width="70%"}
+![](/images/empty-heart/empty-heart-basecolor.png){:height="70%" width="70%"}
 
 * Light and shadow
 <br>
-![](/images/empty-heart/empty-heart-light-and-shadow.PNG){:height="70%" width="70%"}
+![](/images/empty-heart/empty-heart-light-and-shadow.png){:height="70%" width="70%"}
 
 * Lineart
 <br>
-![](/images/empty-heart/empty-heart-lineart.PNG){:height="70%" width="70%"}
+![](/images/empty-heart/empty-heart-lineart.png){:height="70%" width="70%"}
 
 * Rendering the character
 <br>
-![](/images/empty-heart/empty-heart-render.PNG){:height="70%" width="70%"}
+![](/images/empty-heart/empty-heart-render.png){:height="70%" width="70%"}
 
 * Rendering the background
 <br>
