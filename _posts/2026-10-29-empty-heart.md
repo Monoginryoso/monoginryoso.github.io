@@ -45,4 +45,4 @@ References:
 - [『新世紀エヴァンゲリオン』 × bilibiliGoods「The Night Of Fantasy」シリーズ](https://pbs.twimg.com/media/HUlt9QwaQAADKDU?format=jpg&name=large)
 - [第23話。三人目のレイが、ゲンドウの眼鏡を手に自室へ立つ。 ©カラー／Project Eva.](https://echoesanime.com/wp-content/uploads/2026/08/evangelion-rei-blur-12-rei3-glasses-tear.webp)
 - [綾波レイみたくお薬いっぱい](https://stat.ameba.jp/user_images/20150630/08/risnoeva01/a2/e7/j/o0480048013351976482.jpg?caw=800)
-- [Introduction to interpretation of the EEG in intensive care](https://doi.org/10.1016/j.bjae.2018.11.002)
+- [Introduction to interpretation of the EEG in intensive care](https://doi.org/10.1016/j.bjae.2018.11.002) 
