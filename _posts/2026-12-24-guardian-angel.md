@@ -16,23 +16,23 @@ Rather than an addiction to high-risk trading (gambling?), Kurumi's greed for pr
 
 * Concept
 <br>
-![](/images/guardian-angel/guardian-angel-concept.PNG){:height="70%" width="70%"}
+![](/images/guardian-angel/guardian-angel-concept.png){:height="70%" width="70%"}
 
 * Rough
 <br>
-![](/images/guardian-angel/guardian-angel-rough.PNG){:height="70%" width="70%"}
+![](/images/guardian-angel/guardian-angel-rough.png){:height="70%" width="70%"}
 
 * Light and shadow
 <br>
-![](/images/guardian-angel/guardian-angel-light-and-shadow.PNG){:height="70%" width="70%"}
+![](/images/guardian-angel/guardian-angel-light-and-shadow.png){:height="70%" width="70%"}
 
 * Lineart
 <br>
-![](/images/guardian-angel/guardian-angel-lineart.PNG){:height="70%" width="70%"}
+![](/images/guardian-angel/guardian-angel-lineart.png){:height="70%" width="70%"}
 
 * Rendering the character
 <br>
-![](/images/guardian-angel/guardian-angel-render.PNG){:height="70%" width="70%"}
+![](/images/guardian-angel/guardian-angel-render.png){:height="70%" width="70%"}
 
 * Rendering the background
 <br>
